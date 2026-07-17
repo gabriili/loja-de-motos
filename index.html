@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja de Motos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Loja de Peças de Moto</h1>
+  </header>
+
+  <main>
+    <!-- Produtos -->
+    <section id="produtos" class="grid-produtos"></section>
+
+    <!-- Carrinho -->
+    <aside class="carrinho">
+      <h2>🛒 Meu Carrinho</h2>
+      <ul id="lista-carrinho"></ul>
+      <p id="total">Total: R$ 0,00</p>
+
+      <!-- Cálculo de frete -->
+      <h3>Calcular Frete</h3>
+      <input type="text" id="cep" placeholder="Digite seu CEP">
+      <button id="btn-frete">Calcular</button>
+      <p id="frete">Frete: R$ 0,00</p>
+      <p id="final">Total com frete: R$ 0,00</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Loja de Motos</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
